@@ -1,0 +1,31 @@
+## Pastas de build do .NET
+bin/
+obj/
+out/
+
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Rider / JetBrains
+.idea/
+*.swp
+
+## VS Code
+.vscode/
+
+## Arquivos de OS
+.DS_Store
+Thumbs.db
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+## Logs
+*.log
